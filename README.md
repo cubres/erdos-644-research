@@ -34,6 +34,10 @@ To unpack the archived evidence: `python3 tools/unpack_evidence.py`. Older disco
 
 ## Credits
 
-AI-assisted research with Claude and Codex. No new licence is granted to supplied manuscripts or third-party material. Problem source: [Thomas Bloom's page](https://www.erdosproblems.com/644). Other problems: [index](https://github.com/cubres/erdos-research-index).
+AI-assisted research with Claude and Codex. Problem source: [Thomas Bloom's page](https://www.erdosproblems.com/644). Other problems: [index](https://github.com/cubres/erdos-research-index).
+
+## Licence
+
+Our own programs are under the [MIT licence](LICENSE). Manuscripts and third-party material are not covered by it.
 
 Working log: [docs/LOG.md](docs/LOG.md).
